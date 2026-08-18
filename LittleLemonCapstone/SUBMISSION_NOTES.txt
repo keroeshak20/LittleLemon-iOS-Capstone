@@ -1,0 +1,5 @@
+Suggested Project Title:
+Little Lemon iOS Developer Capstone
+
+Suggested submission description:
+A SwiftUI Little Lemon restaurant app featuring a three-page onboarding flow, persistent profile data, logout, stack navigation, a searchable hero section, selectable menu categories, and a summarized food menu list. The repository also includes the Home screen wireframe used as the basis for the implementation.
